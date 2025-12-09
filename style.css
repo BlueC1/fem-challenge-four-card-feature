@@ -1,0 +1,169 @@
+@font-face{
+  font-family: 'Poppins';
+  font-weight: 200;
+  src: url(./fonts/poppins-v24-latin-200.woff2) format(woff2)
+}
+
+@font-face{
+  font-family: 'Poppins';
+  font-weight: 400;
+  src: url(./fonts/poppins-v24-latin-regular.woff2) format(woff2)
+}
+
+@font-face{
+  font-family: 'Poppins';
+  font-weight: 600;
+  src: url(./fonts/poppins-v24-latin-600.woff2) format(woff2)
+}
+
+:root{
+  --red: hsl(0, 78%, 62%);
+  --cyan: hsl(180, 62%, 55%);
+  --orange: hsl(34, 97%, 64%);
+  --blue: hsl(212, 86%, 64%);
+
+  --white: hsl(0, 0%, 100%);
+  --grey-400: hsl(212, 6%, 44%);
+  --grey-500: hsl(234, 12%, 34%);
+}
+
+*{
+  box-sizing: border-box;
+  margin: 0;  
+  padding: 0;
+}
+
+html{
+  font-size: 15px;
+}
+
+body{
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  text-align: center;
+  background-color: var(--white);
+}
+
+.container-header{
+  width: 35rem;
+}
+
+h1{
+  font-size: 1.6rem;
+  font-weight: 200;
+  color: var(--grey-400);
+  margin-bottom: 1rem;
+}
+
+h1 span{
+  font-weight: 600;
+  color: var(--grey-500);
+}
+
+.container-header p{
+  font-size: 0.9rem;
+  color: var(--grey-400);
+  margin-bottom: 2rem;
+}
+
+.container{
+  margin: 4rem auto;
+  width: 20rem;
+}
+
+.container-grid{
+  display: grid;
+  gap: 3rem;
+}
+
+.supervisor,
+.team-builder,
+.karma,
+.calculator{
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+  border-radius: 6px;
+  padding: 2rem;
+  text-align: left;
+}
+
+.supervisor{
+  border-top: 4px solid var(--cyan);
+}
+
+.team-builder{
+  border-top: 4px solid var(--red);
+}
+
+.karma{
+  border-top: 4px solid var(--orange);
+}
+
+.calculator{
+  border-top: 4px solid var(--blue);
+}
+
+h3{
+  color: var(--grey-500);
+  margin-bottom: 0.5rem;
+}
+
+.container-grid p{
+  font-size: 0.8rem;
+  color: var(--grey-400);
+  margin-bottom: 2rem;
+}
+
+.icon-img{
+  width: 4rem;
+  margin-left: 12rem;
+}
+
+
+@media screen and (min-width: 1440px){
+  .container-header{
+    width: 35rem;
+  }
+
+  h1{
+  font-size: 2.3rem;
+  font-weight: 200;
+  color: var(--grey-400);
+}
+
+.container-header p{
+  color: var(--grey-400);
+  margin-bottom: 2rem;
+}
+
+.container{
+  margin: 5rem auto;
+}
+
+.container-grid{
+  margin: 4rem auto;
+  display: grid;
+  gap: 2rem;
+  justify-content: center;
+  grid-template-rows: repeat(3, 7rem); 
+  grid-template-areas: 
+  '. team .'
+  'sup team calc'
+  'sup karma calc'
+  '. karma .';
+}
+
+.supervisor{
+  grid-area: sup;
+}
+
+.team-builder{
+  grid-area: team;
+}
+
+.karma{
+  grid-area: karma;
+}
+
+.calculator{
+  grid-area: calc;
+}
+}
